@@ -10,7 +10,7 @@ export const SocketProvider = ({ children }) => {
 
   useEffect(() => {
     // Only connect once
-    const newSocket = io('http://localhost:5000');
+    const newSocket = io("https://real-time-auction-bidding-platform.vercel.app/");
     setSocket(newSocket);
 
     return () => newSocket.close();
